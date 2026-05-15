@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.bai02.controler.CustomerControllerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-05-14T14:11:05.466Z" hostname="MSI" time="0.017">
+  <properties/>
+  <testcase name="updateMissingCustomerShouldReturnNotFound()" classname="com.example.bai02.controler.CustomerControllerTest" time="0.014"/>
+  <testcase name="createCustomerShouldReturnCreated()" classname="com.example.bai02.controler.CustomerControllerTest" time="0.001"/>
+  <testcase name="updateExistingCustomerShouldReturnOk()" classname="com.example.bai02.controler.CustomerControllerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
